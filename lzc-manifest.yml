@@ -118,8 +118,8 @@ application:
             passwordSelector: "input[name='password']"
 services:
   adguardhome:
-    # upstream: adguard/adguardhome:v1.0.0
-    image: docker.1ms.run/adguard/adguardhome:v1.0.0
+    # upstream: adguard/adguardhome:v1.0.1
+    image: docker.1ms.run/adguard/adguardhome:v1.0.1
     environment:
       - ADGUARD_HOME_DEFAULT_WEB_PORT=3000
     binds:
